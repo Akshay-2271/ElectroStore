@@ -1,7 +1,7 @@
 # ⚡ ElectroStore
 
 A modern and responsive e-commerce web application built with **Next.js
-15**, **TypeScript**, **Tailwind CSS**, and **React Context API**.
+16**, **TypeScript**, **Tailwind CSS**, and **React Context API**.
 
 ## 🚀 Features
 
@@ -22,7 +22,7 @@ A modern and responsive e-commerce web application built with **Next.js
 
 ## 🛠️ Tech Stack
 
--   Next.js 15 (App Router)
+-   Next.js 16 (App Router)
 -   TypeScript
 -   Tailwind CSS
 -   React Context API
@@ -71,8 +71,8 @@ Open:
   Email                Password
   -------------------- -----------
   admin@example.com    admin123
-  akshay@example.com   akshay123
-  test@example.com     test123
+  linkinakshay003@gmail.com  akshay123
+  harsh@gmail.com     harsh123
 
 You can also use **Continue as Guest**.
 
